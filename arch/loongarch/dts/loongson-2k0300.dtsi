@@ -120,6 +120,23 @@
 						  <0x00000000>; /* int3 */
 		};
 
+		gmac0: ethernet@16020000 {
+			compatible = "loongson,ls2k0300-dwmac",
+				     "snps,dwmac-3.70a";
+			reg = <0 0x16020000 0 0x10000>;
+			interrupts = <17 IRQ_TYPE_LEVEL_HIGH>;
+			interrupt-names = "macirq";
+			interrupt-parent = <&liointc1>;
+			snps,pbl = <32>;
+			status = "disabled";
+
+			mdio0: mdio {
+				compatible = "snps,dwmac-mdio";
+				#address-cells = <1>;
+				#size-cells = <0>;
+			};
+		};
+
 		uart0: serial@16100000 {
 			compatible = "loongson,ls2k0300-uart", "ns16550a";
 			reg = <0 0x16100000 0 0x10>;
