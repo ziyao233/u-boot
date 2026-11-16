@@ -1,7 +1,7 @@
 if TARGET_CTCISZ_FOREVER_PI
 
 config SYS_BOARD
-	default "ctcisz-foreverpi"
+	default "foreverpi"
 
 config SYS_VENDOR
 	default "loongson"
