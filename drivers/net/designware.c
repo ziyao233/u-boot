@@ -7,7 +7,7 @@
 /*
  * Designware ethernet IP driver for U-Boot
  */
-
+#define DEBUG
 #include <clk.h>
 #include <cpu_func.h>
 #include <dm.h>
@@ -1063,6 +1063,7 @@ static const struct udevice_id designware_eth_ids[] = {
 	{ .compatible = "st,stm32-dwmac" },
 	{ .compatible = "snps,arc-dwmac-3.70a" },
 	{ .compatible = "sophgo,cv1800b-dwmac" },
+	{ .compatible = "loongson,ls2k0300-dwmac" },
 	{ }
 };
 
